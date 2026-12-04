@@ -4,6 +4,7 @@
 
 | 日期 | 存档 |
 | --- | --- |
+| 2026-12-04 | [查看 reports/2026-12-04.html](reports/2026-12-04.html) |
 | 2026-12-03 | [查看 reports/2026-12-03.html](reports/2026-12-03.html) |
 | 2026-12-02 | [查看 reports/2026-12-02.html](reports/2026-12-02.html) |
 | 2026-12-01 | [查看 reports/2026-12-01.html](reports/2026-12-01.html) |
