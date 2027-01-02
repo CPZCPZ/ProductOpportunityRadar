@@ -4,6 +4,7 @@
 
 | 日期 | 存档 |
 | --- | --- |
+| 2027-01-02 | [查看 reports/2027-01-02.html](reports/2027-01-02.html) |
 | 2027-01-01 | [查看 reports/2027-01-01.html](reports/2027-01-01.html) |
 | 2026-12-31 | [查看 reports/2026-12-31.html](reports/2026-12-31.html) |
 | 2026-12-30 | [查看 reports/2026-12-30.html](reports/2026-12-30.html) |
